@@ -1,0 +1,9 @@
+title: RockHold
+description: Legal documents and support information for RockHold.
+baseurl: "/rockhold-legal"
+url: "https://a-parfenov.github.io"
+markdown: kramdown
+theme: null
+exclude:
+  - README.md
+  - AGENTS.md
